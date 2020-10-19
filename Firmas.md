@@ -1,5 +1,5 @@
 # create-review
-### Petición
+## Petición
 **POST** /item/<id_item>/reviews
 ```json
 {
@@ -8,15 +8,15 @@
 	"comment": "Free text upt to 120 characters"
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## create-answer
-### Petición
+# create-answer
+## Petición
 **POST** /item/<id_item>/questions/<id_question>/answer
 ```json
 {
@@ -24,15 +24,15 @@ Status code: 200 / 404 / 500
 	"user_id": 461549
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## create-item & update-item
-### Petición
+# create-item & update-item
+## Petición
 **POST** /item
 **PUT** /item/<id_item>
 ```json
@@ -51,27 +51,27 @@ Status code: 200 / 404 / 500
 	]
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## delete-item
-### Petición
+# delete-item
+## Petición
 **DELETE** /item/<id_item>
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## get-item
-### Petición
+# get-item
+## Petición
 **GET** /item/<id_item>
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
@@ -90,10 +90,10 @@ Status code: 200 / 404 / 500
 	]
 }
 ```
-## get-items
-### Petición
+# get-items
+## Petición
 **GET** /items?q=search%20terms
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
@@ -131,8 +131,8 @@ Status code: 200 / 404 / 500
 	]
 }
 ```
-## add-item-cart
-### Petición
+# add-item-cart
+## Petición
 **PUT** /users/<id_user>/cart
 ```json
 {
@@ -140,27 +140,27 @@ Status code: 200 / 404 / 500
 	"quantity": 5
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## delete-item-cart
-### Petición
+# delete-item-cart
+## Petición
 **DELETE** /users/<id_user>/cart/item/<id_item>
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
 	"message": "ok"
 }
 ```
-## get-cart
-### Petición
+# get-cart
+## Petición
 **GET** /users/<id_user>/cart
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
@@ -178,8 +178,8 @@ Status code: 200 / 404 / 500
 	]
 }
 ```
-## payment
-### Petición
+# payment
+## Petición
 **POST** /payments
 ```json
 {
@@ -194,10 +194,10 @@ Status code: 200 / 404 / 500
 	}
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 500
-## payment-gateway
-### Petición
+# payment-gateway
+## Petición
 **POST** /mock-payment-service?callback=https://<laurel-host>/payments/landing/<id_user>
 ```json
 {
@@ -207,10 +207,10 @@ Status code: 200 / 500
 	"cvv": 999
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 301 / 500
 ## payment-landing
-### Petición
+## Petición
 **POST** /payments/landing/<id_user>
 ```json
 {
@@ -218,12 +218,12 @@ Status code: 301 / 500
 	"result": "ok"
 }
 ```
-### Respuesta
+## Respuesta
 Status code: 200 / 500
-## users
-### Petición
+# users
+## Petición
 **GET** /users/<id_user>
-### Respuesta
+## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
