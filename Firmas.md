@@ -225,3 +225,13 @@ Status code: 200 / 500
 **GET** /users/<id_user>
 ### Respuesta
 Status code: 200 / 404 / 500
+```json
+{
+	"user_id": 654132,
+	"name": "jane",
+	"last_name": "doe",
+	"document_type": "cc",
+	"document_number": "12345",
+	"email": "jane.doe@mail.com"
+}
+```
