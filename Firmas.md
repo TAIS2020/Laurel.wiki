@@ -16,3 +16,18 @@ Status code: 200 / 404 / 500
 	"message": "ok"
 }
 ```
+## create-answer
+### Petición
+```json
+{
+	"message": "Up to 120 characters",
+	"user_id": 461549
+}
+```
+### Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
