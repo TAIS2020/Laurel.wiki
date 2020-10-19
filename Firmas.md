@@ -267,6 +267,7 @@ Status code: 200 / 404 / 500
 **POST** /users/<id_user>/shipping-request
 ```json
 {
+	"shipping_id": 23423,
 	"payment_id": 46782
 }
 ```
@@ -281,7 +282,21 @@ Status code: 200 / 404 / 500
 # shipping-confirmation
 ## Petición
 **PUT** /shippings/<id_shipping>/confirm
+```json
+{
+	"carrier": "Deprisa",
+	"sending_timestamp ": "2020-10-19 10:00:00",
+	"tracking_code": "6ASDF576",
+	"expected_delivery_date": "2020-10-20"
+}
+```
 ## Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
 
 # create-notification
 ## Petición
