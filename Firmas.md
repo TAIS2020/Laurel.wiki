@@ -235,3 +235,20 @@ Status code: 200 / 404 / 500
 	"email": "jane.doe@mail.com"
 }
 ```
+# get-address-price
+## Petición
+GET /shipping/price?from_lat=999&from_long=999&to_lat=888&to_long=888
+## Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"price": 25,
+	"message": "ok"
+}
+```
+# create-shipping
+## Petición
+## Respuesta
+# create-shipping-request
+## Petición
+## Respuesta
