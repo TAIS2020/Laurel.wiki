@@ -237,7 +237,7 @@ Status code: 200 / 404 / 500
 ```
 # get-address-price
 ## Petición
-GET /shipping/price?from_lat=999&from_long=999&to_lat=888&to_long=888
+**GET** /shipping/price?from_lat=999&from_long=999&to_lat=888&to_long=888
 ## Respuesta
 Status code: 200 / 404 / 500
 ```json
@@ -248,7 +248,30 @@ Status code: 200 / 404 / 500
 ```
 # create-shipping
 ## Petición
+**POST** /shipping
+```json
+{
+	"payment_id": 48732
+}
+```
 ## Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
+
 # create-shipping-request
 ## Petición
+**POST** /users/<id_user>/shipping-request
+## Respuesta
+# shipping-confirmation
+## Petición
+**PUT** /shippings/<id_shipping>/confirm
+## Respuesta
+
+# create-notification
+## Petición
+**POST** /notification
 ## Respuesta
