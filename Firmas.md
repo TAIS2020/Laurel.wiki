@@ -1,6 +1,6 @@
 ## create-review
 ### Petición
-POST /item/<id_item>/reviews
+**POST** /item/<id_item>/reviews
 ```json
 {
 	"item_id": 1,
@@ -9,9 +9,7 @@ POST /item/<id_item>/reviews
 }
 ```
 ### Respuesta
-
 Status code: 200 / 404 / 500
-
 ```json
 {
 	"message": "ok"
@@ -19,7 +17,7 @@ Status code: 200 / 404 / 500
 ```
 ## create-answer
 ### Petición
-POST /item/<id_item>/questions/<id_question>/answer
+**POST** /item/<id_item>/questions/<id_question>/answer
 ```json
 {
 	"message": "Up to 120 characters",
@@ -35,8 +33,8 @@ Status code: 200 / 404 / 500
 ```
 ## create-item & update-item
 ### Petición
-POST /item
-PUT /item/<id_item>
+**POST** /item
+**PUT** /item/<id_item>
 ```json
 {
 	"name": "Item name up to 50 characters",
@@ -92,3 +90,138 @@ Status code: 200 / 404 / 500
 	]
 }
 ```
+## get-items
+### Petición
+**GET** /items?q=search%20terms
+### Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"items": [
+		{
+			"item_id": 451239,
+			"name": "Item name up to 50 characters",
+			"description" : "description up to 1000 characters",
+			"price": 100.00,
+			"in_stock": 50,
+			"photos": [
+				{
+					"url": "https://image-host/idphoto1"
+				},
+				{
+					"url": "https://image-host/idphoto2"
+				}
+			]
+		},
+		{
+			"item_id": 451240,
+			"name": "Item name up to 50 characters",
+			"description" : "description up to 1000 characters",
+			"price": 100.00,
+			"in_stock": 50,
+			"photos": [
+				{
+					"url": "https://image-host/idphoto3"
+				},
+				{
+					"url": "https://image-host/idphoto4"
+				}
+			]
+		}
+	]
+}
+```
+## add-item-cart
+### Petición
+**PUT** /users/<id_user>/cart
+```json
+{
+	"item": 456741,
+	"quantity": 5
+}
+```
+### Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
+## delete-item-cart
+### Petición
+**DELETE** /users/<id_user>/cart/item/<id_item>
+### Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
+## get-cart
+### Petición
+**GET** /users/<id_user>/cart
+### Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"items": [
+		{
+			"item_id": 46776,
+			"quantity": 2,
+			"unit_price": 5000
+		},
+		{
+			"item_id": 46777,
+			"quantity": 1,
+			"unit_price": 200
+		},
+	]
+}
+```
+## payment
+### Petición
+**POST** /payments
+```json
+{
+	"user_id": 7861241,
+	"payment_method": "cc",
+	"quotas": 12,
+	"billing_address": {
+		"zip": 111021,
+		"address_number": "calle 80 No. 65 - 75",
+		"city_id": "BOG",
+		"country_id": "COL"
+	}
+}
+```
+### Respuesta
+Status code: 200 / 500
+## payment-gateway
+### Petición
+**POST** /mock-payment-service?callback=https://<laurel-host>/payments/landing/<id_user>
+```json
+{
+	"card_number": 4654654564,
+	"card_holder": "jane doe",
+	"card_expiration_date": "08/23",
+	"cvv": 999
+}
+```
+### Respuesta
+Status code: 301 / 500
+## payment-landing
+### Petición
+**POST** /payments/landing/<id_user>
+```json
+{
+	"transaction_id": 635473,
+	"result": "ok"
+}
+```
+### Respuesta
+Status code: 200 / 500
+## users
+### Petición
+**GET** /users/<id_user>
+### Respuesta
+Status code: 200 / 404 / 500
