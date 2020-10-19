@@ -1,0 +1,1 @@
+![componentes](https://raw.githubusercontent.com/TAIS2020/Laurel/main/images/Laurel%20-%20diagramas-components.svg)
