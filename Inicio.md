@@ -7,7 +7,7 @@
 
 # Descripción
 
-Laurel es una plataforma de comercio digital enfocado a la prestación y contratación de servicios ofrecidos por contratistas de electricidad, plomería/fontanería, instalaciones, cocina, guardería, entre muchos otros.
+Laurel es una plataforma de e-commerce en donde los usuarios se registran como compradores y/o vendedores, creando un catálogo de productos, manejando inventarios y con una pasarela de pago y opción de envío sin ninguna intervención de terceros.
 
 # Canvas
 
@@ -20,3 +20,24 @@ Laurel es una plataforma de comercio digital enfocado a la prestación y contrat
 # Diagrama de componentes
 
 ![componentes](https://raw.githubusercontent.com/TAIS2020/Laurel/main/images/Laurel%20-%20diagramas-components.svg)
+
+# Firmas de las interfaces
+
+## create-review
+### Petición
+```json
+{
+	"item_id": 1,
+	"score": 5, // 1 to 5
+	"comment": "Free text upt to 120 characters"
+}
+```
+### Respuesta
+
+Status code: 200 / 404 / 500
+
+```json
+{
+	"message": "ok"
+}
+```
