@@ -265,7 +265,19 @@ Status code: 200 / 404 / 500
 # create-shipping-request
 ## Petición
 **POST** /users/<id_user>/shipping-request
+```json
+{
+	"payment_id": 46782
+}
+```
 ## Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```
+
 # shipping-confirmation
 ## Petición
 **PUT** /shippings/<id_shipping>/confirm
