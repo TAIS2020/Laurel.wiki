@@ -1,17 +1,4 @@
-# Integrantes
 
-* Diego Rodríguez
-* Margo Guzman
-* Miguel Cortés
-* Yssa Gharibeh
-
-# Descripción
-
-Laurel es una plataforma de e-commerce en donde los usuarios se registran como compradores y/o vendedores, creando un catálogo de productos, manejando inventarios y con una pasarela de pago y opción de envío sin ninguna intervención de terceros.
-
-# Canvas
-
-![canvas](https://user-images.githubusercontent.com/7977317/96335746-58e0a200-1040-11eb-9e6f-eca0d6f8e71c.png)
 
 # Casos de uso
 
