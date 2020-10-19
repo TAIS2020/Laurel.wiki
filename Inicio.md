@@ -5,7 +5,7 @@
 ```json
 {
 	"item_id": 1,
-	"score": 5, // 1 to 5
+	"score": 5,
 	"comment": "Free text upt to 120 characters"
 }
 ```
