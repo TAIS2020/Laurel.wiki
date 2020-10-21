@@ -1,7 +1,7 @@
 # Integrantes
 
 * Diego Rodríguez
-* Margo Guzman
+* Marco Guzman
 * Miguel Cortés
 * Yssa Gharibeh
 
