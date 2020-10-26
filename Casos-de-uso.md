@@ -1,1 +1,1 @@
-![casos de uso](https://github.com/TAIS2020/Laurel/blob/main/images/Laurel%20-%20diagramas-use-cases.png)
+![casos de uso](https://github.com/TAIS2020/Laurel/blob/develop/images/Laurel%20-%20diagramas-use-cases.png)
