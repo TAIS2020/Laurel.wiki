@@ -232,7 +232,8 @@ Status code: 200 / 404 / 500
 	"last_name": "doe",
 	"document_type": "cc",
 	"document_number": "12345",
-	"email": "jane.doe@mail.com"
+	"email": "jane.doe@mail.com",
+	"phone": "573015574489"
 }
 ```
 # get-address-price
