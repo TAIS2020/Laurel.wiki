@@ -1,0 +1,1 @@
+![Imagen de diagrama de desplegue](https://github.com/TAIS2020/Laurel/blob/feature/mockups/images/Laurel%20-%20diagrama-desplegue.jpg)
