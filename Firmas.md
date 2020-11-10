@@ -302,4 +302,16 @@ Status code: 200 / 404 / 500
 # create-notification
 ## Petición
 **POST** /notification
+```json
+{
+	"idUser": 1,
+	"message": "Se envia la notificacion al usuario",
+}
+```
 ## Respuesta
+Status code: 200 / 404 / 500
+```json
+{
+	"message": "ok"
+}
+```a
