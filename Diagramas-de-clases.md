@@ -5,3 +5,7 @@
 # Payments
 
 ![class diagram - payments](https://github.com/TAIS2020/Laurel/blob/develop/images/class/payments.png)
+
+# Scoring
+
+![class diagram - scoring](https://github.com/TAIS2020/Laurel/blob/develop/images/class/scoring.png)
