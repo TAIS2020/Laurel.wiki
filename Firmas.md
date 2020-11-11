@@ -186,12 +186,7 @@ Status code: 200 / 404 / 500
 	"user_id": 7861241,
 	"payment_method": "cc",
 	"quotas": 12,
-	"billing_address": {
-		"zip": 111021,
-		"address_number": "calle 80 No. 65 - 75",
-		"city_id": "BOG",
-		"country_id": "COL"
-	}
+	"address_number": "calle 80 No. 65 - 75"
 }
 ```
 ## Respuesta
