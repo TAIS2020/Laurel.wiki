@@ -13,3 +13,7 @@
 # Shopping cart
 
 ![class diagram - scoring](https://github.com/TAIS2020/Laurel/blob/develop/images/class/shoppings.png)
+
+# Users
+
+![class diagram - scoring](https://github.com/TAIS2020/Laurel/blob/develop/images/class/users.png)
