@@ -1,1 +1,0 @@
-![class diagram](https://raw.githubusercontent.com/TAIS2020/Laurel/develop/images/Laurel%20-%20diagramas-classes.svg)
