@@ -236,11 +236,8 @@ Status code: 200 / 404 / 500
 **GET** /shipping/price?from_lat=999&from_long=999&to_lat=888&to_long=888
 ## Respuesta
 Status code: 200 / 404 / 500
-```json
-{
-	"price": 25,
-	"message": "ok"
-}
+```
+25
 ```
 # create-shipping
 ## Petición
