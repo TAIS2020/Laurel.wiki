@@ -281,7 +281,7 @@ Status code: 200 / 404 / 500
 ```json
 {
 	"carrier": "Deprisa",
-	"sending_timestamp ": "2020-10-19 10:00:00",
+	"sending_timestamp": "2020-10-19 10:00:00",
 	"tracking_code": "6ASDF576",
 	"expected_delivery_date": "2020-10-20"
 }
