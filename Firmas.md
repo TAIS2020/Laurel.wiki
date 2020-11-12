@@ -247,7 +247,7 @@ Status code: 200 / 404 / 500
 **POST** /shipping
 ```json
 {
-	"payment_id": 48732
+	"paymentId": 48732
 }
 ```
 ## Respuesta
