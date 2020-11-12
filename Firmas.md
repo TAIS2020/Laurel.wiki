@@ -247,11 +247,11 @@ Status code: 200 / 404 / 500
 	"paymentId": 48732,
 	"items": [
 		{
-			"itemId": 1,
+			"id": 1,
 			"quantity": 2
 		},
 		{
-			"itemId": 2,
+			"id": 2,
 			"quantity": 1
 		}
 	],
