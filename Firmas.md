@@ -244,7 +244,18 @@ Status code: 200 / 404 / 500
 **POST** /shipping
 ```json
 {
-	"paymentId": 48732
+	"paymentId": 48732,
+	"items": [
+		{
+			"itemId": 1,
+			"quantity": 2
+		},
+		{
+			"itemId": 2,
+			"quantity": 1
+		}
+	],
+	"address": "address line"
 }
 ```
 ## Respuesta
