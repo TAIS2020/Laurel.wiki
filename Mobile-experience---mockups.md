@@ -9,3 +9,7 @@
 # My account
 
 ![home-page](https://github.com/TAIS2020/Laurel/blob/feature/mockups/images/mockups/my-account.png)
+
+# Search
+
+![search-marketplace](https://github.com/TAIS2020/Laurel/blob/feature/mockups/images/mockups/search-marketplace.png)
