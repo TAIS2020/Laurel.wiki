@@ -17,3 +17,7 @@
 # Users
 
 ![class diagram - scoring](https://github.com/TAIS2020/Laurel/blob/develop/images/class/users.png)
+
+# Notifications
+
+![class diagram - notifications](https://github.com/TAIS2020/Laurel/blob/develop/images/class/notifications.png)
