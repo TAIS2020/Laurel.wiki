@@ -288,17 +288,33 @@ Status code: 200 / 404 / 500
 **PUT** /shippings/<id_shipping>/confirm
 ```json
 {
-	"carrier": "Deprisa",
-	"sending_timestamp": "2020-10-19 10:00:00",
-	"tracking_code": "6ASDF576",
-	"expected_delivery_date": "2020-10-20"
+    "carrier": "Deprisa",
+    "sendingTimestamp": "2020-11-12 16:30:05",
+    "trackingCode": "abc-123",
+    "expectedDeliveryDate": "2020-11-13"
 }
 ```
 ## Respuesta
 Status code: 200 / 404 / 500
 ```json
 {
-	"message": "ok"
+    "id": 2,
+    "paymentId": 2167,
+    "address": "some address",
+    "carrier": "Deprisa",
+    "trackingCode": "abc-123",
+    "sendingTimestamp": "2020-11-12T16:30:05",
+    "expectedDeliveryDate": "2020-11-13",
+    "items": [
+        {
+            "id": 1,
+            "quantity": 2
+        },
+        {
+            "id": 2,
+            "quantity": 20
+        }
+    ]
 }
 ```
 
